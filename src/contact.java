@@ -10,6 +10,4 @@ public class contact {
         this.phone = phone;
         this.email = email;
     }
-
-    // main + methods below...
 }
